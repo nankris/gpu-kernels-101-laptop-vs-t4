@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "machine": "macOS-15.4.1-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "mlx": "0.32.4",
+  "quick": false,
+  "stat": "best (min) of N runs after warmup",
+  "date": "2026-11-09 17:17"
+ },
+ "e4_stride": [
+  {
+   "stride": 1,
+   "time_ms": 3.114250022917986,
+   "useful_GBs": 86.19585904296846
+  },
+  {
+   "stride": 3,
+   "time_ms": 6.074875011108816,
+   "useful_GBs": 44.18781547095631
+  },
+  {
+   "stride": 5,
+   "time_ms": 9.070583037100732,
+   "useful_GBs": 29.594068529226664
+  },
+  {
+   "stride": 9,
+   "time_ms": 15.500959008932114,
+   "useful_GBs": 17.317345065251736
+  },
+  {
+   "stride": 17,
+   "time_ms": 37.569416977930814,
+   "useful_GBs": 7.145052481322388
+  },
+  {
+   "stride": 33,
+   "time_ms": 39.214833988808095,
+   "useful_GBs": 6.84525289783482
+  },
+  {
+   "stride": 65,
+   "time_ms": 26.529708004090935,
+   "useful_GBs": 10.118296664200251
+  },
+  {
+   "stride": 129,
+   "time_ms": 38.443374971393496,
+   "useful_GBs": 6.9826194032066216
+  },
+  {
+   "stride": 257,
+   "time_ms": 50.559791969135404,
+   "useful_GBs": 5.30926741478423
+  },
+  {
+   "stride": 1025,
+   "time_ms": 51.06125003658235,
+   "useful_GBs": 5.257126603984077
+  }
+ ],
+ "bench_spread": {
+  "timed_cases": 10,
+  "median_over_min_typical": 1.2363339862089355
+ }
+}

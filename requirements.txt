@@ -1,0 +1,6 @@
+numpy
+matplotlib
+Markdown
+torch
+numba
+mlx; sys_platform == "darwin" and platform_machine == "arm64"

@@ -1,0 +1,14 @@
+{
+  "id": "nandigamharikrishna/gpu-kernels-101-cuda-t4",
+  "title": "gpu-kernels-101-cuda-t4",
+  "code_file": "kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
